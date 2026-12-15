@@ -1,0 +1,3 @@
+Willkommen bei Support-Platte. Diese Website bietet dir eine einfache Möglichkeit Unterstützung zu finden und dich mit anderen Menschen auszutauschen. Dabei stehen eine einfache Bedienung und eine übersichtliche Gestaltung im Vordergrund. Support-Platte soll dir dabei helfen schnell und unkompliziert die passende Unterstützung zu erhalten. Die Website wird ständig weiterentwickelt und verbessert um dir in Zukunft noch mehr Möglichkeiten bieten zu können.
+
+**[[text](url)](https://alsholijihad-cloud.github.io/Support-Platte/)**
